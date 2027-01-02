@@ -1,0 +1,7 @@
+const q=document.getElementById('q'),bar=document.getElementById('chips'),secs=[...document.querySelectorAll('section')];let cat=-1;
+const apply=()=>{const v=q.value.trim().toLowerCase();document.body.classList.toggle('searching',!!v);secs.forEach((s,i)=>{s.querySelectorAll('.grid a').forEach(a=>a.hidden=!a.textContent.toLowerCase().includes(v));s.hidden=(cat>=0&&cat!==i)||!s.querySelector('a:not([hidden])')});document.getElementById('none').hidden=secs.some(s=>!s.hidden);
+for(const[sel,slug]of[['.hero','class-notes-maker'],['.hackbanner','subdomain-finder']]){const el=document.querySelector(sel),a=document.querySelector(`.grid a[href*="${slug}"]`);if(el&&a)el.hidden=a.hidden||a.closest('section').hidden}};
+['All tools',...secs.map(s=>s.querySelector('h2').textContent)].forEach((n,i)=>{const b=document.createElement('button');b.textContent=n;b.setAttribute('aria-pressed',!i);b.onclick=()=>{cat=i-1;[...bar.children].forEach(x=>x.setAttribute('aria-pressed',x===b));apply()};bar.append(b)});
+q.oninput=apply;
+
+document.querySelectorAll('.chip img').forEach(img=>{const base=img.getAttribute('src').replace(/^.*\//,'').replace('.png',''),names=[base,base.replace('aakash','akash'),base[0].toUpperCase()+base.slice(1),base.replace('aakash','Akash')],list=[...new Set(names)].flatMap(n=>['png','jpg','jpeg','webp','PNG','JPG'].map(e=>`assets/partners/${n}.${e}`));let i=0;const next=()=>{if(i<list.length)img.src=list[i++];else img.replaceWith(img.alt)};img.onerror=next;next()});

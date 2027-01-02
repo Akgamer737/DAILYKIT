@@ -1,0 +1,41 @@
+# DailyKit
+> Free online PDF, text, image, video and everyday tools.
+
+## Tools
+- [Merge PDF](https://daily-kit.netlify.app/merge-pdf.html): Join PDFs into one file
+- [Split PDF](https://daily-kit.netlify.app/split-pdf.html): Separate pages
+- [Compress PDF](https://daily-kit.netlify.app/compress-pdf.html): Make a file smaller
+- [Image to PDF](https://daily-kit.netlify.app/image-to-pdf.html): Turn pictures into a PDF
+- [PDF to Images](https://daily-kit.netlify.app/pdf-to-images.html): Save pages as images
+- [Image Resizer](https://daily-kit.netlify.app/image-resizer.html): Change image size
+- [JPG to PNG](https://daily-kit.netlify.app/jpg-to-png.html): Convert JPG images
+- [PNG to JPG](https://daily-kit.netlify.app/png-to-jpg.html): Convert PNG images
+- [PDF Password Protection](https://daily-kit.netlify.app/pdf-password-protection.html): Encrypt a PDF
+- [Class Notes Maker](https://daily-kit.netlify.app/class-notes-maker.html): Printable notes from class material
+- [Word Counter](https://daily-kit.netlify.app/word-counter.html): Count words
+- [Character Counter](https://daily-kit.netlify.app/character-counter.html): Count characters
+- [Text Case Converter](https://daily-kit.netlify.app/text-case-converter.html): Change letter case
+- [Remove Duplicate Lines](https://daily-kit.netlify.app/remove-duplicate-lines.html): Clean up lists
+- [Stylish Text Generator](https://daily-kit.netlify.app/stylish-text-generator.html): Decorative text
+- [Password Generator](https://daily-kit.netlify.app/password-generator.html): Make strong passwords
+- [URL Encoder](https://daily-kit.netlify.app/url-encoder.html): Encode a URL
+- [URL Decoder](https://daily-kit.netlify.app/url-decoder.html): Decode a URL
+- [DNS Lookup](https://daily-kit.netlify.app/dns-lookup.html): Find DNS records
+- [User-Agent Checker](https://daily-kit.netlify.app/user-agent-checker.html): See your browser string
+- [Base64 Encoder](https://daily-kit.netlify.app/base64-encoder.html): Encode to Base64
+- [Base64 Decoder](https://daily-kit.netlify.app/base64-decoder.html): Decode Base64
+- [Currency Converter](https://daily-kit.netlify.app/currency-converter.html): Exchange rates
+- [Unit Converter](https://daily-kit.netlify.app/unit-converter.html): Convert units
+- [Temperature Converter](https://daily-kit.netlify.app/temperature-converter.html): Celsius and Fahrenheit
+- [Weight Converter](https://daily-kit.netlify.app/weight-converter.html): Kilograms, pounds and more
+- [Length Converter](https://daily-kit.netlify.app/length-converter.html): Metres, feet and more
+- [Area Converter](https://daily-kit.netlify.app/area-converter.html): Land and floor area
+- [Volume Converter](https://daily-kit.netlify.app/volume-converter.html): Litres, gallons and more
+- [World Clock](https://daily-kit.netlify.app/world-clock.html): Time around the world
+- [Calendar](https://daily-kit.netlify.app/calendar.html): Browse dates
+- [Public Holiday Finder](https://daily-kit.netlify.app/public-holiday-finder.html): Holidays by country
+- [Image Compressor](https://daily-kit.netlify.app/image-compressor.html): Reduce image file size
+- [Photo Studio Pro](https://daily-kit.netlify.app/photo-editor.html): Edit photos with filters, crop, text, brush and frames
+- [Video Studio Pro](https://daily-kit.netlify.app/video-editor.html): Edit videos with filters, animation, music, text and trim
+- [Subdomain Finder](https://daily-kit.netlify.app/subdomain-finder.html): Find subdomains and DNS details of a website
+- [File to PDF](https://daily-kit.netlify.app/file-to-pdf.html): Convert Word, Excel, HTML, text and images to PDF

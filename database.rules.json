@@ -1,0 +1,1 @@
+{"rules":{"admins":{"$u":{".read":"auth.uid===$u"}},"users":{".read":"root.child(\"admins\").child(auth.uid).val()===true",".write":"root.child(\"admins\").child(auth.uid).val()===true","$u":{".read":"auth.uid===$u"}},"orders":{".read":"root.child(\"admins\").child(auth.uid).val()===true"}}}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://daily-kit.netlify.app/sitemap.xml
